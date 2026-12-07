@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Says - Memory Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span>SIMON <span class="highlight">SAYS</span></span>
+            </div>
+
+            <button class="sound-btn" id="soundBtn" title="Toggle Sound">
+                🔊
+            </button>
+        </header>
+
+        <!-- Game Content -->
+        <main class="game-content">
+
+            <div class="heading">
+                <p class="subtitle">MEMORY CHALLENGE</p>
+                <h1>Test Your <span>Memory</span></h1>
+                <p class="description">
+                    Watch the sequence carefully and repeat it.
+                    How far can you go?
+                </p>
+            </div>
+
+            <!-- Score Cards -->
+            <div class="stats">
+
+                <div class="stat-card level">
+                    <span class="stat-label">LEVEL</span>
+                    <span class="stat-value" id="level">0</span>
+                </div>
+
+                <div class="stat-card score">
+                    <span class="stat-label">SCORE</span>
+                    <span class="stat-value" id="score">0</span>
+                </div>
+
+                <div class="stat-card best">
+                    <span class="stat-label">BEST</span>
+                    <span class="stat-value" id="bestScore">0</span>
+                </div>
+
+            </div>
+
+            <!-- Status -->
+            <div class="status-container">
+                <div class="status-indicator" id="statusIndicator"></div>
+                <p id="statusText">Press Start to Play</p>
+            </div>
+
+            <!-- Game Board -->
+            <div class="game-board">
+
+                <button class="tile green" id="green" aria-label="Green button">
+                    <span class="tile-icon">●</span>
+                </button>
+
+                <button class="tile red" id="red" aria-label="Red button">
+                    <span class="tile-icon">●</span>
+                </button>
+
+                <button class="tile yellow" id="yellow" aria-label="Yellow button">
+                    <span class="tile-icon">●</span>
+                </button>
+
+                <button class="tile blue" id="blue" aria-label="Blue button">
+                    <span class="tile-icon">●</span>
+                </button>
+
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+
+                <button class="start-btn" id="startBtn">
+                    <span>▶</span>
+                    Start Game
+                </button>
+
+                <button class="restart-btn" id="restartBtn">
+                    ↻
+                </button>
+
+            </div>
+
+            <!-- Instructions -->
+            <div class="instructions">
+
+                <div class="instruction watch">
+                    <span class="instruction-icon">👀</span>
+                    <div>
+                        <h3>Watch</h3>
+                        <p>Observe the sequence</p>
+                    </div>
+                </div>
+
+                <div class="instruction remember">
+                    <span class="instruction-icon">🧠</span>
+                    <div>
+                        <h3>Remember</h3>
+                        <p>Memorize the pattern</p>
+                    </div>
+                </div>
+
+                <div class="instruction repeat">
+                    <span class="instruction-icon">⚡</span>
+                    <div>
+                        <h3>Repeat</h3>
+                        <p>Tap the same sequence</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
