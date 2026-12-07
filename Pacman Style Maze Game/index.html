@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"
+    />
+    <title>Neon Maze — Arcade</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <div class="brand">
+          <div class="logo">◕</div>
+          <div>
+            <h1>NEON MAZE</h1>
+            <p>ARCADE • CHOMP • SURVIVE</p>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn" id="soundBtn" title="Sound">🔊</button
+          ><button class="icon-btn" id="pauseBtn" title="Pause">⏸</button>
+        </div>
+      </header>
+      <section class="stats">
+        <div class="stat">
+          <div class="stat-label">SCORE</div>
+          <div class="stat-value score" id="score">000000</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">HIGH SCORE</div>
+          <div class="stat-value" id="high">000000</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">LIVES</div>
+          <div class="stat-value lives" id="lives">♥ ♥ ♥</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">LEVEL</div>
+          <div class="stat-value" id="level">01</div>
+        </div>
+      </section>
+      <div class="difficulty-row">
+        <label for="difficulty">DIFFICULTY</label
+        ><select id="difficulty" aria-label="Select difficulty">
+          <option value="easy" selected>Easy · Chill</option>
+          <option value="normal">Normal · Classic</option>
+          <option value="hard">Hard · Challenge</option></select
+        ><span id="difficultyHint">Slower player · relaxed ghosts</span>
+      </div>
+      <div class="game-shell">
+        <div class="canvas-wrap">
+          <canvas id="game" aria-label="Maze game"></canvas>
+          <div class="countdown" id="countdown" aria-live="assertive"></div>
+          <div class="toast" id="toast"></div>
+          <div class="overlay" id="overlay">
+            <div class="modal">
+              <div class="eyebrow">READY PLAYER ONE</div>
+              <h2 id="modalTitle">NEON MAZE</h2>
+              <p id="modalText">
+                Eat every dot, grab power orbs, and dodge the ghosts. Survive as
+                long as you can!
+              </p>
+              <button class="primary" id="startBtn">START GAME</button>
+              <div>
+                <button class="secondary" id="howBtn">HOW TO PLAY</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hint">
+        <div>MOVE <strong>↑ ↓ ← →</strong> or <strong>W A S D</strong></div>
+        <div><strong>SPACE</strong> pause</div>
+      </div>
+      <div class="mobile-controls">
+        <div class="dpad">
+          <button class="pad up" data-dir="up">▲</button
+          ><button class="pad left" data-dir="left">◀</button
+          ><button class="pad center">MOVE</button
+          ><button class="pad right" data-dir="right">▶</button
+          ><button class="pad down" data-dir="down">▼</button>
+        </div>
+      </div>
+      <div class="footer">
+        COLLECT ALL DOTS <span>•</span> POWER UP <span>•</span> DON'T GET CAUGHT
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
